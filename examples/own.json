@@ -1,0 +1,14 @@
+{
+ "source": "example",
+ "currency": "GEL",
+ "items": [
+  {
+   "name": "Silver ring with pearl",
+   "price": 110
+  },
+  {
+   "name": "Leather belt",
+   "price": 150
+  }
+ ]
+}

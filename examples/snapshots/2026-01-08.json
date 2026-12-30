@@ -1,0 +1,118 @@
+{
+ "date": "2026-01-08",
+ "shops": [
+  {
+   "name": "Shop A",
+   "status": "OK",
+   "n": 10
+  },
+  {
+   "name": "Shop B",
+   "status": "NOT READ",
+   "n": 0,
+   "why": "example"
+  }
+ ],
+ "rows": [
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 1",
+   "price": 100,
+   "currency": "GEL",
+   "url": "https://example.com/ring-1",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 2",
+   "price": 120,
+   "currency": "GEL",
+   "url": "https://example.com/ring-2",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 3",
+   "price": 112,
+   "currency": "GEL",
+   "url": "https://example.com/ring-3",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 4",
+   "price": 160,
+   "currency": "GEL",
+   "url": "https://example.com/ring-4",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 5",
+   "price": 180,
+   "currency": "GEL",
+   "url": "https://example.com/ring-5",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 6",
+   "price": 220,
+   "currency": "GEL",
+   "url": "https://example.com/ring-6",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 7",
+   "price": 220,
+   "currency": "GEL",
+   "url": "https://example.com/ring-7",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 8",
+   "price": 240,
+   "currency": "GEL",
+   "url": "https://example.com/ring-8",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 9",
+   "price": 260,
+   "currency": "GEL",
+   "url": "https://example.com/ring-9",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  },
+  {
+   "shop": "Shop A",
+   "name": "Silver ring 10",
+   "price": 280,
+   "currency": "GEL",
+   "url": "https://example.com/ring-10",
+   "stock": true,
+   "kind": "ring",
+   "material": "silver"
+  }
+ ]
+}
